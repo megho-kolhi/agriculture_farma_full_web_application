@@ -1,0 +1,117 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                   ADMIN QUICK REFERENCE CARD                              ║
+║                   Content Moderation System                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ ACCESS ADMIN DASHBOARD                                                   │
+├──────────────────────────────────────────────────────────────────────────┤
+│ URL: /admin/dashboard                                                    │
+│ Required Role: Admin                                                     │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ QUICK ACTIONS                                                            │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 👁️  HIDE     - Make content invisible (reversible)                      │
+│ 👁️‍🗨️ UNHIDE   - Make hidden content visible again                       │
+│ 🗑️  DELETE   - Permanently remove content (NOT reversible)              │
+│ ✅ APPROVE  - Approve blog posts or reports                             │
+│ ❌ DISMISS  - Dismiss false reports                                      │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ CONTENT TYPES YOU CAN MODERATE                                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 📝 Forum Posts      - Discussion topics                                 │
+│ 💬 Forum Comments   - Replies to posts                                  │
+│ 📰 Blog Articles    - User-submitted blogs                              │
+│ 🛒 Products         - Marketplace listings                              │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ REPORT CATEGORIES                                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│ • Spam or misleading                                                     │
+│ • Inappropriate content                                                  │
+│ • Harassment or bullying                                                 │
+│ • Violence or dangerous content                                          │
+│ • Adult or sexual content ⚠️                                            │
+│ • Hate speech or discrimination                                          │
+│ • Misinformation                                                         │
+│ • Other                                                                  │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ MODERATION WORKFLOW                                                      │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 1. User reports inappropriate content                                    │
+│ 2. Report appears in "Pending Reports" section                           │
+│ 3. Content gets flagged automatically                                    │
+│ 4. Admin reviews the content                                             │
+│ 5. Admin takes action: Hide, Delete, or Dismiss                          │
+│ 6. Admin approves or dismisses the report                                │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ DASHBOARD SECTIONS                                                       │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 📊 Statistics          - Overview of platform metrics                   │
+│ 🚨 Alert Statistics    - Pending reports & flagged content              │
+│ 🚩 Pending Reports     - User-submitted reports awaiting review         │
+│ ⚠️  Flagged Content    - Content reported by users (tabbed view)        │
+│ 📝 Post Moderation     - All forum posts with search/filter             │
+│ 💬 Comments Moderation - Recent comments across all posts               │
+│ 📰 Blog Moderation     - Blog approval and management                   │
+│ 🛒 Product Moderation  - Marketplace product oversight                  │
+│ 👥 User Management     - User accounts and role assignment              │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ SEARCH & FILTER OPTIONS                                                  │
+├──────────────────────────────────────────────────────────────────────────┤
+│ Posts Section:                                                           │
+│ • Search by title, content, or author                                    │
+│ • Filter by category                                                     │
+│ • Sort by: Newest, Oldest, Author                                        │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ CONTENT STATUS BADGES                                                    │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 🔴 Flagged (#)   - Reported # times by users                            │
+│ ⚫ Hidden        - Currently invisible to public                         │
+│ 🟢 Visible       - Currently visible to public                          │
+│ 🟢 Approved      - Admin approved (blogs)                               │
+│ 🟡 Pending       - Awaiting admin approval (blogs)                      │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ IMPORTANT REMINDERS                                                      │
+├──────────────────────────────────────────────────────────────────────────┤
+│ ⚠️  HIDE before DELETE - Always review before permanent removal         │
+│ ⚡ High flags first - Review content with most reports                  │
+│ 📋 Check context - Don't act on reports alone                           │
+│ 🔄 Daily checks - Review pending reports daily                          │
+│ ✅ Be consistent - Apply same rules to everyone                         │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ USER MANAGEMENT                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│ • View all registered users                                              │
+│ • Change user roles (User, Consultant, Admin)                            │
+│ • Delete users (also deletes all their content)                          │
+│ • Cannot delete your own admin account                                   │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ KEYBOARD SHORTCUTS (In Development)                                     │
+├──────────────────────────────────────────────────────────────────────────┤
+│ Future feature - Planned enhancements                                    │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║ Emergency Contact: platform-admin@sindhjokhetinet.pk                           ║
+║ Support: admin-help@sindhjokhetinet.pk                                         ║
+╚══════════════════════════════════════════════════════════════════════════╝
